@@ -1,6 +1,7 @@
 import React from 'react'
 import { ArrowRight, BarChart3, TrendingUp, Users, Target } from 'lucide-react'
 import Button from '../Shared/Button'
+import picture from '../../../public/Picture.jpeg'
 
 function Hero() {
   return (
@@ -25,12 +26,12 @@ function Hero() {
                 </span>
               </div>
 
-              <h1 className="animate-fade-up animation-delay-200 text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-primary leading-[1.1] mb-6">
+              <h1 className="animate-fade-up animation-delay-200 text-4xl sm:text-5xl md:text-6xl lg:text-6xl font-bold text-primary leading-[1.1] mb-6">
                 Turning Marketing Into{' '}
                 <span className="text-accent">Measurable</span> Business Growth.
               </h1>
 
-              <p className="animate-fade-up animation-delay-400 text-base sm:text-lg md:text-xl text-text-muted leading-relaxed mb-8 max-w-xl">
+              <p className="animate-fade-up animation-delay-400 text-base sm:text-lg md:text-lg text-text-muted leading-relaxed mb-8 max-w-xl">
                 I’m Muhammad Yasir — a WordPress Developer and Digital Marketing Specialist focused on SEO, social media, websites, and practical business growth.
               </p>
 
@@ -65,15 +66,7 @@ function Hero() {
               <div className="relative w-full aspect-square max-w-lg mx-auto">
                 {/* Main visual card */}
                 <div className="absolute inset-0 bg-gradient-to-br from-primary to-primary-light rounded-3xl shadow-2xl flex items-center justify-center">
-                  <div className="text-center p-8">
-                    <div className="w-32 h-32 sm:w-40 sm:h-40 mx-auto mb-6 rounded-full bg-accent/20 flex items-center justify-center border-4 border-accent/30">
-                      <span className="text-5xl sm:text-6xl font-bold text-accent font-['Poppins']">Y</span>
-                    </div>
-                    <h3 className="text-xl sm:text-2xl font-bold text-white mb-2">Muhammad Yasir</h3>
-                    <p className="text-white/70 text-sm sm:text-base">
-                      Digital Marketing & Business Growth
-                    </p>
-                  </div>
+                  <img src={picture} alt="Profile" />
                 </div>
 
                 {/* Floating cards */}
