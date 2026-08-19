@@ -65,7 +65,7 @@ function Hero() {
             <div className="order-1 lg:order-2 relative">
               <div className="relative w-full aspect-square max-w-lg mx-auto">
                 {/* Main visual card */}
-                <div className="absolute inset-0 bg-gradient-to-br from-primary to-primary-light rounded-3xl shadow-2xl flex items-center justify-center">
+                <div className="absolute inset-0 bg-gradient-to-br from-primary to-primary-light rounded-3xl shadow-2xl flex items-center justify-center overflow-hidden">
                   <img src={picture} alt="Profile" />
                 </div>
 
